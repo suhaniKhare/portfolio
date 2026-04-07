@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suhani Khare — Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">SK<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name reveal-up">
+        <span class="name-line">Suhani</span>
+        <span class="name-line italic">Khare</span>
+      </h1>
+
+      <div class="hero-role reveal-up">
+        <span id="typedText"></span><span class="type-cursor">|</span>
+      </div>
+
+      <p class="hero-desc reveal-up">
+        B.Tech IT student at SGSITS Indore · Full-Stack MERN Developer ·<br/>
+        400+ DSA problems solved · Building things that matter.
+      </p>
+
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num">400<span class="stat-plus">+</span></span>
+          <span class="stat-label">DSA Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">8.4</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Live Projects</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Crafting digital<br/><em>experiences</em> with code.</h2>
+        </div>
+        <div class="about-right">
+          <p class="about-text">
+            I'm Suhani Khare, a passionate B.Tech Information Technology student at <strong>SGSITS, Indore</strong> (Class of 2027). I love turning complex problems into clean, scalable software.
+          </p>
+          <p class="about-text">
+            With a strong grounding in <strong>Data Structures &amp; Algorithms</strong> and full-stack development using the <strong>MERN stack</strong>, I build applications that are fast, accessible, and production-ready.
+          </p>
+          <p class="about-text">
+            Currently seeking internship and project opportunities where I can contribute meaningfully, learn rapidly, and grow as an engineer.
+          </p>
+          <div class="about-links">
+            <a href="https://linkedin.com/in/suhani-khare-81b502303/" target="_blank" class="about-link">LinkedIn ↗</a>
+            <a href="https://github.com/suhaniKhare" target="_blank" class="about-link">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title">Technical<br/><em>Arsenal</em></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-card-icon">{ }</div>
+          <h3 class="skill-card-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="100">
+          <div class="skill-card-icon">⚙</div>
+          <h3 class="skill-card-title">Frameworks</h3>
+          <div class="skill-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Redux</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="200">
+          <div class="skill-card-icon">🗄</div>
+          <h3 class="skill-card-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="300">
+          <div class="skill-card-icon">☁</div>
+          <h3 class="skill-card-title">Cloud &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span class="tag">Microsoft Azure</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Render</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="400">
+          <div class="skill-card-icon">🛠</div>
+          <h3 class="skill-card-title">Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">VS Code</span>
+            <span class="tag">Postman</span>
+            <span class="tag">IntelliJ</span>
+            <span class="tag">Canva</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="500">
+          <div class="skill-card-icon">📚</div>
+          <h3 class="skill-card-title">Coursework</h3>
+          <div class="skill-tags">
+            <span class="tag">DSA</span>
+            <span class="tag">OS</span>
+            <span class="tag">DBMS</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Computer Networks</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title">Selected<br/><em>Work</em></h2>
+
+      <div class="projects-list">
+
+        <!-- Project 1 -->
+        <div class="project-item">
+          <div class="project-number">01</div>
+          <div class="project-body">
+            <div class="project-header">
+              <h3 class="project-title">Lost &amp; Found Portal</h3>
+              <div class="project-date">Apr – Jun 2025</div>
+            </div>
+            <p class="project-desc">
+              A scalable full-stack campus web application enabling students to report, browse, and claim lost items securely — with real-time updates, JWT authentication, and CI/CD deployment on Render.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="highlight-num">12+</span>
+                <span class="highlight-label">Responsive UI Components</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">10+</span>
+                <span class="highlight-label">RESTful APIs</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">&lt;2s</span>
+                <span class="highlight-label">Avg Image Load</span>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">React.js</span>
+              <span class="stack-tag">Node.js</span>
+              <span class="stack-tag">Express.js</span>
+              <span class="stack-tag">MongoDB</span>
+              <span class="stack-tag">JWT</span>
+              <span class="stack-tag">Cloudinary</span>
+              <span class="stack-tag">Bootstrap</span>
+              <span class="stack-tag">Render</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-btn">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-item">
+          <div class="project-number">02</div>
+          <div class="project-body">
+            <div class="project-header">
+              <h3 class="project-title">Wanderlust</h3>
+              <div class="project-date">Jan 2025</div>
+            </div>
+            <p class="project-desc">
+              A full-stack Airbnb-style travel booking platform where users can list, search, and book properties globally. Features interactive map-based filtering, role-based access for guests and hosts, and a 90%+ Lighthouse score.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="highlight-num">10+</span>
+                <span class="highlight-label">REST APIs</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">90%+</span>
+                <span class="highlight-label">Lighthouse Score</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">2</span>
+                <span class="highlight-label">Role-Based Access Levels</span>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">React.js</span>
+              <span class="stack-tag">Node.js</span>
+              <span class="stack-tag">Express.js</span>
+              <span class="stack-tag">MongoDB</span>
+              <span class="stack-tag">Mapbox</span>
+              <span class="stack-tag">JWT</span>
+              <span class="stack-tag">Tailwind CSS</span>
+              <span class="stack-tag">Render</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-btn">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <div class="section-label">04 / Achievements</div>
+      <h2 class="section-title">Milestones &amp;<br/><em>Recognition</em></h2>
+
+      <div class="achievements-grid">
+
+        <div class="achievement-card">
+          <div class="achievement-icon">🏅</div>
+          <h3 class="achievement-title">NPTEL Elite + Silver</h3>
+          <p class="achievement-desc">
+            Completed a 4-week course by IIT Madras via the NPTEL SWAYAM platform, earning Elite + Silver badge recognition.
+          </p>
+          <a href="#" class="achievement-link">View Certificate ↗</a>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">💻</div>
+          <h3 class="achievement-title">400+ DSA Problems</h3>
+          <p class="achievement-desc">
+            Solved 400+ Data Structures &amp; Algorithms problems across LeetCode, GeeksforGeeks, and CodeChef — 300+ on LeetCode alone.
+          </p>
+          <a href="#" class="achievement-link">LeetCode Profile ↗</a>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">🏢</div>
+          <h3 class="achievement-title">Deloitte Virtual Internship</h3>
+          <p class="achievement-desc">
+            Completed the Deloitte Technology Consulting Virtual Internship on Forage, solving real-time client problems and building business-oriented tech proposals.
+          </p>
+          <a href="#" class="achievement-link">View Certificate ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-label">05 / Education</div>
+      <h2 class="section-title">Academic<br/><em>Journey</em></h2>
+
+      <div class="edu-timeline">
+        <div class="edu-item">
+          <div class="edu-year">2023 – 2027</div>
+          <div class="edu-content">
+            <h3 class="edu-degree">B.Tech — Information Technology</h3>
+            <p class="edu-school">Shri Govindram Seksaria Institute of Technology, Indore</p>
+            <div class="edu-badge">CGPA: 8.4</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2021 – 2022</div>
+          <div class="edu-content">
+            <h3 class="edu-degree">Senior Secondary — CBSE</h3>
+            <p class="edu-school">Holy Family Convent School, Indore</p>
+            <div class="edu-badge">90%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">06 / Contact</div>
+      <div class="contact-inner">
+        <h2 class="contact-heading">Let's build something<br/><em>great together.</em></h2>
+        <p class="contact-sub">Open to internships, collaborations, and exciting projects.</p>
+
+        <div class="contact-links">
+          <a href="mailto:suhanikhare1345@gmail.com" class="contact-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">suhanikhare1345@gmail.com ↗</span>
+          </a>
+          <a href="tel:+918319901653" class="contact-item">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 83199 01653 ↗</span>
+          </a>
+          <a href="https://linkedin.com/in/suhani-khare-81b502303/" target="_blank" class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">/suhani-khare-81b502303 ↗</span>
+          </a>
+          <a href="https://github.com/suhaniKhare" target="_blank" class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">suhaniKhare ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">SK<span class="dot">.</span></div>
+        <p class="footer-text">© 2025 Suhani Khare. Designed &amp; Built with ♥</p>
+        <button class="back-to-top" id="backToTop">↑ Top</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
